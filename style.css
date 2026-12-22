@@ -536,7 +536,7 @@ transparent
     align-items:center;
     text-align:center;
     overflow:hidden;
-    background-image:url("images/bg.png");
+    background-image:url("images/bg.webp");
     background-repeat:no-repeat;
     background-size:cover;
     background-position:center;
@@ -2866,7 +2866,7 @@ footer{
     width:450px;
     height:450px;
 
-    background:url("images/con\ \(2\).png") no-repeat center;
+    background:url("images/con\ \(2\).webp") no-repeat center;
 
     background-size:contain;
 
@@ -2947,7 +2947,7 @@ footer{
     max-width:1800px;
     height:420px;
     margin:0 auto;
-    background:url("images/hyd2.png") no-repeat;
+    background:url("images/hyd2.webp") no-repeat;
     background-size:contain;
     background-position:center 10px;
     overflow:visible;
