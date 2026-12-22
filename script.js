@@ -1,4 +1,4 @@
-const eventDate = new Date("February 26, 2027 00:00:00").getTime();
+const eventDate = new Date("March 30, 2027 00:00:00").getTime();
 
 function initCountdown() {
     const daysEl = document.getElementById("days");
